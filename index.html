@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar sesión - CogniVITA+</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="login-card">
+    <!-- Logo principal del proyecto -->
+    <img src="logo_cognitiva.png" alt="Logo CogniVITA+" class="logo">
+
+    <h1>Bienvenida a <span>CogniVITA+</span></h1>
+    <p>Tu espacio de bienestar y crecimiento mental 🌿</p>
+
+    <!-- Botones de autenticación -->
+    <button class="btn-google" onclick="loginGoogle()">🔑 Ingresar con Google</button>
+    <button class="btn-facebook" onclick="loginFacebook()">📘 Ingresar con Facebook</button>
+    <button class="btn-crear" onclick="crearCuenta()">✨ Crear una cuenta</button>
+
+    <!-- Patrocinadores -->
+    <div class="patrocinadores">
+        <h3>Patrocinan:</h3>
+        <div class="logos">
+        <img src="env_joven-.png" alt="Patrocinador 1">
+        <img src="patrocinador2.png" alt="Patrocinador 2">
+        <img src="hagalo_real-.png" alt="Patrocinador 3">
+        </div>
+    </div>
+    </main>
+
+    <script>
+    // Simulación de inicio de sesión
+    function loginGoogle() {
+        alert("Redirigiendo a Google...");
+        window.location.href = "bienvenida.html";
+    }
+
+    function loginFacebook() {
+        alert("Redirigiendo a Facebook...");
+        window.location.href = "bienvenida.html";
+    }
+
+    function crearCuenta() {
+        alert("Creando nueva cuenta...");
+        window.location.href = "bienvenida.html";
+    }
+    </script>
+</body>
+</html>
